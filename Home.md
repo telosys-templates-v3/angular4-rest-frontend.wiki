@@ -1,6 +1,6 @@
 # Angular4 - Telosys 3 Template
 
-This template is used by [Telosys](http://www.telosys.org/) to generate an Angular web app using basic RESTful API services based on any backend server template of telosys : #
+This template is used by [Telosys](http://www.telosys.org/) to generate an Angular web app using basic RESTful API services based on any backend server template of telosys :
 * [Node.JS](https://github.com/telosys-templates-v3/javascript-web-rest-nodejs-express)
 * [Python+Bottle](https://github.com/telosys-templates-v3/python-web-rest-bottle)
 * [JAX-RS](https://github.com/telosys-templates-v3/java-web-rest-jaxrs1-T300)
