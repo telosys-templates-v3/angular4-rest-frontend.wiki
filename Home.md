@@ -14,6 +14,9 @@ The Angular CLI version used in the template is v1.1.2
 ## Getting started
 
 ### 1. Install Angular CLI
+
+`npm install -g @angular/cli`
+
 ### 2. Generate your code with the current bundle
 * Define the variables REST_URL_ROOT and REST_API_ROOT in telosys-tools.cfg ( for example : `REST_URL_ROOT=http://localhost:3000`,  `REST_API_ROOT=/api/v1`)
 * Download the bundle containing the templates
